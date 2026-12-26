@@ -1,0 +1,8 @@
+Semen|Semen Gresik 40kg|Semen portland untuk konstruksi umum|58000
+Semen|Semen Tiga Roda 50kg|Semen serbaguna untuk beton dan plester|71000
+Cat|Cat Tembok Dulux 5kg|Cat interior warna putih tahan lama|185000
+Cat|Cat Kayu Avian 1kg|Cat minyak mengkilap untuk kayu dan besi|68000
+Keramik|Keramik Roman 40x40|Keramik lantai motif marmer isi 6 keping|75000
+Sanitasi|Kloset Duduk Toto|Kloset keramik dual flush warna putih|1450000
+Elektronik|Lampu LED Philips 12W|Lampu hemat energi cahaya putih terang|42000
+Semen|Semen Keputih|Semen yang diolah menggunakan sumber daya alam yang ditemukan di Keputih|20000
